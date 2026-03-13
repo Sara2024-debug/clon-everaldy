@@ -90,7 +90,9 @@ document.getElementById("info-cultivo").innerHTML = `
 <img src="img/cafe2.jpg" width="300">
 
 <p>
-El café es uno de los cultivos más importantes de Colombia.
+El café es uno de los cultivos más importantes de Colombia y es reconocido a nivel mundial por su calidad.
+    Se cultiva principalmente en zonas montañosas donde el clima y la altura favorecen su producción.
+    Además, representa una fuente importante de empleo para muchas familias campesinas.
 </p>
 
 `;
@@ -109,7 +111,9 @@ document.getElementById("info-cultivo").innerHTML = `
 
 
 <p>
-El cacao es el fruto del cual se obtiene el chocolate.
+    El cacao es el fruto del cual se obtiene el chocolate. Este cultivo se produce en regiones tropicales
+    y es muy valorado por la industria alimentaria. En muchas regiones rurales es una fuente importante
+    de ingresos para los agricultores.
 </p>
 
 `;
@@ -127,7 +131,9 @@ document.getElementById("info-cultivo").innerHTML = `
 
 
 <p>
-El plátano es un alimento básico en muchas regiones de Colombia.
+ El plátano es un alimento básico en muchas regiones de Colombia. Es rico en energía y nutrientes,
+    y se utiliza en diferentes preparaciones tradicionales como patacones, tajadas y sopas.
+    Su cultivo es común en climas cálidos y húmedos.
 </p>
 
 `;
@@ -145,7 +151,9 @@ document.getElementById("info-cultivo").innerHTML = `
 
 
 <p>
-El aguacate es un fruto muy nutritivo y cultivado en muchas zonas del país.
+  El aguacate es un fruto muy nutritivo y cultivado en muchas zonas del país.
+    Contiene grasas saludables, vitaminas y minerales. En los últimos años su producción
+    ha aumentado debido a su alta demanda en mercados nacionales e internacionales.
 </p>
 
 `;
@@ -164,7 +172,9 @@ document.getElementById("info-cultivo").innerHTML = `
 
 
 <p>
-El mango es una fruta tropical muy dulce y popular en climas cálidos.
+    El mango es una fruta tropical muy dulce y popular en climas cálidos.
+    Se consume fresco, en jugos, postres y diferentes preparaciones.
+    Además, es una buena fuente de vitamina C y antioxidantes.
 </p>
 
 `;
