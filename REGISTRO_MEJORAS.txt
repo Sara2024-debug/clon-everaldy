@@ -1,0 +1,176 @@
+Las tres debilidades que detecté fueron: 
+1 Falta el uso de la etiqueta nav (impacto medio)
+2 En el archivo css se repiten algunos estilos como .galeria, .formulario y .btn y esto puede hacer 
+que mantener el código sea más dificil (impacto bajo)
+3 la página tiene muy poca información (impacto bajo)
+
+ *Propuestas de mejora* 
+ 1 Cambiar los botones por enlaces nav 
+ 2 agrupar los estilos iguales para  no repetirlos constantemente 
+ 3 añadir más información aunque sea sobre los cultivos
+
+   MEJORAS 
+   1 
+   ANTES 
+
+   <section id="vista-inicio" class="vista activa">
+  <div class="grid-botones">
+    <button class="btn" data-vista="cultivo">Tipo de cultivo</button>
+    <button class="btn" data-vista="galeria">Galería de fotos</button>
+    <button class="btn" data-vista="historias">Historias</button>
+    <button class="btn" data-vista="inscripcion">Inscripción</button>
+    <button class="btn btn-principal" data-vista="contacto">Contacto</button>
+  </div>
+</section>
+  
+    DESPUÉS 
+
+     <section id="vista-inicio" class="vista activa">
+
+<nav>
+  <div class="grid-botones">
+    <a href="#" class="btn" data-vista="cultivo">Tipo de cultivo</a>
+    <a href="#" class="btn" data-vista="galeria">Galería de fotos</a>
+    <a href="#" class="btn" data-vista="historias">Historias</a>
+    <a href="#" class="btn" data-vista="inscripcion">Inscripción</a>
+    <a href="#" class="btn btn-principal" data-vista="contacto">Contacto</a>
+  </div>
+</nav>
+</section>
+
+  En este cree enlaces nav conservando el mismo estilo de la página de mi compañera 
+
+    2 
+    ANTES
+
+    .galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.formulario{
+display:flex;
+flex-direction:column;
+max-width:300px;
+gap:15px;
+margin-left:20px;
+}
+
+.formulario{
+display:flex;
+flex-direction:column;
+max-width:300px;
+gap:15px;
+margin-left:20px;
+background-color:#e8f5e9;
+padding:20px;
+border-radius:8px;
+}
+
+
+     DESPUES
+
+     .galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.formulario{
+  display:flex;
+  flex-direction:column;
+  max-width:300px;
+  gap:15px;
+  margin-left:20px;
+  background-color:#e8f5e9;
+  padding:20px;
+  border-radius:8px;
+}  
+
+
+En este punto dejé en un solo bloque los estilos que habián repetidos en CSS 
+
+
+  3 Con los cultivos 
+
+  ANTES 
+
+  <p>
+El café es uno de los cultivos más importantes de Colombia.
+</p>
+
+ <p>
+El cacao es el fruto del cual se obtiene el chocolate.
+</p>
+
+<p>
+El plátano es un alimento básico en muchas regiones de Colombia.
+</p>
+
+<p>
+El aguacate es un fruto muy nutritivo y cultivado en muchas zonas del país.
+</p>
+
+<p>
+El mango es una fruta tropical muy dulce y popular en climas cálidos.
+</p>
+
+         DESPUÉS 
+
+ <p>
+El café es uno de los cultivos más importantes de Colombia y es reconocido a nivel mundial por su calidad.
+    Se cultiva principalmente en zonas montañosas donde el clima y la altura favorecen su producción.
+    Además, representa una fuente importante de empleo para muchas familias campesinas.
+</p>
+
+  <p>
+    El cacao es el fruto del cual se obtiene el chocolate. Este cultivo se produce en regiones tropicales
+    y es muy valorado por la industria alimentaria. En muchas regiones rurales es una fuente importante
+    de ingresos para los agricultores.
+</p>
+
+ <p>
+  El plátano es un alimento básico en muchas regiones de Colombia. Es rico en energía y nutrientes,
+    y se utiliza en diferentes preparaciones tradicionales como patacones, tajadas y sopas.
+    Su cultivo es común en climas cálidos y húmedos.
+</p>
+   
+<p>
+  El aguacate es un fruto muy nutritivo y cultivado en muchas zonas del país.
+    Contiene grasas saludables, vitaminas y minerales. En los últimos años su producción
+    ha aumentado debido a su alta demanda en mercados nacionales e internacionales.
+</p>
+
+
+<p>
+    El mango es una fruta tropical muy dulce y popular en climas cálidos.
+    Se consume fresco, en jugos, postres y diferentes preparaciones.
+    Además, es una buena fuente de vitamina C y antioxidantes.
+</p>
+
+
+En este punto se amplió la información sobre los cultivos
